@@ -57,7 +57,7 @@ Using Regen GUI
 + Blocks
  Coal Block, Iron Block, Gold Block, Diamond Block, Redstone Block, Lapis Block, Emerald Block, Netherite Block , Stone, Deepslate.
 + Woods
- oak, spruce, birch, jungle, acacia, dark oak.
+ Oak, Spruce, Birch, Jungle, Acacia, DarkOoak.
 
 ## Editing The Config File
 ``Block_Regen: true`` Regeneration On / OFF  
