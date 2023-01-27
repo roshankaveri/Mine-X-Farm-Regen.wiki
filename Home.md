@@ -1,4 +1,4 @@
-# **Mine-X-Farm-Regen Wiki **
+# **Mine-X-Farm-Regen Wiki**
 Regenerate All Ores , Ore Blocks And Wood With Custom Delay , Drop , Regions
 
 ## **INFORMATION**
